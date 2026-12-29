@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dooker.igooli",
+      "sha256_cert_fingerprints": [
+        "41:0F:9F:27:F9:FE:91:20:D6:E6:71:7A:90:48:9E:62:73:2E:22:F5:23:99:FF:14:60:79:3C:61:35:6D:6D:82"
+      ]
+    }
+  }
+]
